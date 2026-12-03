@@ -24,6 +24,7 @@ Free educational guides and practical resources for anyone who wants to start, r
 
 | Episode | Resource | Access |
 |---|---|---|
+| 01 | A New Beginning - Online Career Guidance | [Read Online](episodes/01-A-New-Beginning/README.md) |
 | 02 | Choosing the Right IT Career | [View PDF](episodes/02-IT-Careers-Without-Extensive-Coding/Choosing-the-Right-IT-Career.pdf) |
 
 [![Download Episode 02 Guide](https://img.shields.io/badge/DOWNLOAD-EPISODE_02_FREE_GUIDE-16877D?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://raw.githubusercontent.com/nisarnis-prog/IT-Career-Guidance-Series/main/episodes/02-IT-Careers-Without-Extensive-Coding/Choosing-the-Right-IT-Career.pdf)
