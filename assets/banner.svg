@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="460" viewBox="0 0 1200 460">
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#091322"/>
+      <stop offset="100%" stop-color="#1C3650"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40"
+             patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40"
+            fill="none" stroke="#FFFFFF"
+            stroke-opacity=".045"/>
+    </pattern>
+
+    <linearGradient id="gold">
+      <stop offset="0%" stop-color="#E5B675"/>
+      <stop offset="100%" stop-color="#F5D9A6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="460" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="460" rx="22" fill="url(#grid)"/>
+
+  <circle cx="1110" cy="30" r="250"
+          fill="none" stroke="#FFFFFF" stroke-opacity=".06"/>
+  <circle cx="1110" cy="30" r="190"
+          fill="none" stroke="#FFFFFF" stroke-opacity=".08"/>
+  <circle cx="1110" cy="30" r="130"
+          fill="none" stroke="#E5B675" stroke-opacity=".18"/>
+
+  <rect x="64" y="52" width="46" height="5"
+        rx="2" fill="#E5B675"/>
+
+  <text x="64" y="87" fill="#E5B675"
+        font-family="Arial,sans-serif"
+        font-size="17" font-weight="bold" letter-spacing="4">
+    SEASON 01 / IT CAREER GUIDANCE
+  </text>
+
+  <text x="60" y="167" fill="#FFFFFF"
+        font-family="Arial,sans-serif"
+        font-size="66" font-weight="900">
+    YOUR FUTURE IN IT
+  </text>
+
+  <text x="60" y="244" fill="url(#gold)"
+        font-family="Arial,sans-serif"
+        font-size="76" font-weight="900">
+    STARTS HERE.
+  </text>
+
+  <text x="65" y="295" fill="#B9CBDF"
+        font-family="Arial,sans-serif" font-size="24">
+    Explore. Learn. Build. Grow.
+  </text>
+
+  <path d="M75 365 L240 345 L405 365 L570 325
+           L735 345 L900 310 L1065 290"
+        fill="none" stroke="#E5B675"
+        stroke-width="3" stroke-linecap="round"/>
+
+  <g fill="#E5B675">
+    <circle cx="75" cy="365" r="7"/>
+    <circle cx="240" cy="345" r="7"/>
+    <circle cx="405" cy="365" r="7"/>
+    <circle cx="570" cy="325" r="7"/>
+    <circle cx="735" cy="345" r="7"/>
+    <circle cx="900" cy="310" r="7"/>
+    <circle cx="1065" cy="290" r="7"/>
+  </g>
+
+  <text x="65" y="424" fill="#D1DEEB"
+        font-family="Arial,sans-serif"
+        font-size="17" font-weight="bold" letter-spacing="2">
+    7 EPISODES  /  FREE GUIDES  /  BEGINNER FRIENDLY
+  </text>
+</svg>

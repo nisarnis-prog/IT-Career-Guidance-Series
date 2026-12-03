@@ -1,0 +1,15 @@
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.mp3
+*.wav
+*.mp4
+*.blend
+*.psd
+*.ai
+*.log
+Thumbs.db
+.DS_Store
+__pycache__/
